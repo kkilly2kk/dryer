@@ -1,0 +1,17 @@
+# IDE/Workspace
+.metadata/
+.settings/
+.project
+.cproject
+.cproject~
+
+# Build outputs
+Debug/
+Release/
+
+# Logs/Launch
+*.log
+*.launch
+
+# CubeMX
+*.ioc
